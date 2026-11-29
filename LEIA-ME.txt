@@ -1,0 +1,2 @@
+SIMULADOR TON T3 — V1.1.0 — acréscimo padrão de 6%
+Abra index.html para testar no navegador do computador. Para instalar como PWA, publique os arquivos juntos na raiz de uma hospedagem HTTPS estática. No Android abra o endereço no Chrome e use Instalar aplicativo; no iPhone abra no Safari e use Compartilhar > Adicionar à Tela de Início. Abra online uma vez para preparar o cache offline. As taxas são fornecidas pelo usuário e não verificadas. Não há processamento de pagamentos nem armazenamento de clientes. Teste a instalação e o modo offline no aparelho antes de usar.
